@@ -44,6 +44,7 @@
 - [AffiliateFast](https://affiliatefa.st/) (Work In Progress)
 - [TemplateFast](https://templatefa.st/) (Work In Progress)
 - [StackFast](https://stackfa.st/) (Work In Progress)
+- [ListingFast](https://listingfa.st/) (Work In Progress)
 
 ---
 
