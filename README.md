@@ -30,6 +30,7 @@
 - [The Chuddening](https://thechuddening.com/)
 - [BarStack](https://barstack.app/) (Work In Progress)
 - [Eef Vantongerloo Artist Portfolio](https://eefvantongerloo.com/) (Work In Progress)
+- [Promo-Team.net](https://promo-team.net/) (Always The Latest Discounts - Work In Progress)
 
 ## ⏱️ The Fast Show
 - [ShitFast](https://shitfa.st/) (Museum of AI Slop Websites)
